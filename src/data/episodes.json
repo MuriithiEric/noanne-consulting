@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ep-001",
+    "season": 1,
+    "episode": 1,
+    "title": "AI in Africa: Where Are We Now?",
+    "category": "AI in Africa",
+    "duration": "00:00",
+    "description": "A deep dive into the current state of AI adoption across the African continent.",
+    "image": "/images/episodes/ep-001.jpg",
+    "audioUrl": null,
+    "featured": true
+  },
+  {
+    "id": "ep-002",
+    "season": 1,
+    "episode": 2,
+    "title": "The Future of Work in the AI Era",
+    "category": "Future of Work",
+    "duration": "00:00",
+    "description": "How AI is reshaping jobs, skills, and career paths across industries.",
+    "image": "/images/episodes/ep-002.jpg",
+    "audioUrl": null,
+    "featured": false
+  },
+  {
+    "id": "ep-003",
+    "season": 1,
+    "episode": 3,
+    "title": "Digital Transformation for Organizations",
+    "category": "Digital Transformation",
+    "duration": "00:00",
+    "description": "Practical strategies for leading AI adoption within your organization.",
+    "image": "/images/episodes/ep-003.jpg",
+    "audioUrl": null,
+    "featured": false
+  },
+  {
+    "id": "ep-004",
+    "season": 1,
+    "episode": 4,
+    "title": "Ethical and Responsible AI Adoption",
+    "category": "AI Ethics",
+    "duration": "00:00",
+    "description": "Why ethical frameworks matter and how to build responsible AI practices.",
+    "image": "/images/episodes/ep-004.jpg",
+    "audioUrl": null,
+    "featured": false
+  }
+]

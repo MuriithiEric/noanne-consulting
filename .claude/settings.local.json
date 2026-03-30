@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/USER/Desktop/**)",
+      "Bash(npx create-next-app@latest noanne-consulting --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-eslint --yes)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

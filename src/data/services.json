@@ -1,0 +1,56 @@
+[
+  {
+    "id": "svc-01",
+    "number": "01",
+    "title": "AI Training & Capacity Building",
+    "description": "We design and deliver tailored AI training programs for teams, educators, and institutions, ensuring practical understanding and immediate application.",
+    "image": "/images/services/training.jpg",
+    "items": ["Tailored team programs", "Educator workshops", "Institutional AI curriculum"],
+    "link": "/services/ai-training"
+  },
+  {
+    "id": "svc-02",
+    "number": "02",
+    "title": "AI Adoption & Integration Support",
+    "description": "From assessment to execution, we guide organizations through the seamless integration of AI into existing systems and workflows.",
+    "image": "/images/services/integration.jpg",
+    "items": ["AI readiness assessment", "System integration planning", "Workflow automation support"],
+    "link": "/services/ai-adoption"
+  },
+  {
+    "id": "svc-03",
+    "number": "03",
+    "title": "AI for Career & Professional Growth",
+    "description": "We support professionals in navigating career transitions, upskilling, and positioning themselves for opportunities in the AI-driven economy.",
+    "image": "/images/services/career.jpg",
+    "items": ["Career transition coaching", "AI skills upskilling", "Positioning for the AI economy"],
+    "link": "/services/career-growth"
+  },
+  {
+    "id": "svc-04",
+    "number": "04",
+    "title": "Digital Communication Strategy",
+    "description": "We help brands communicate effectively in a digital-first world through strategic messaging, content, and audience engagement frameworks.",
+    "image": "/images/services/communication.jpg",
+    "items": ["Strategic messaging frameworks", "Content strategy", "Audience engagement systems"],
+    "link": "/services/digital-communication"
+  },
+  {
+    "id": "svc-05",
+    "number": "05",
+    "title": "AI Tools Advisory & Implementation",
+    "description": "We provide expert guidance on selecting and implementing AI tools that align with your operational and strategic goals.",
+    "image": "/images/services/tools.jpg",
+    "items": ["AI tool selection", "Implementation support", "ROI assessment"],
+    "link": "/services/ai-tools"
+  },
+  {
+    "id": "svc-06",
+    "number": "06",
+    "title": "Speaking & Facilitation",
+    "description": "Expert-led speaking and facilitation for conferences, organizations, and institutions looking to explore AI and digital transformation.",
+    "image": "/images/services/speaking.jpg",
+    "items": ["Conference keynotes", "Panel facilitation", "Tech event consulting"],
+    "link": "/speaking"
+  }
+]

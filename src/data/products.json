@@ -1,0 +1,38 @@
+[
+  {
+    "id": "p-01",
+    "name": "AI Foundations Workbook",
+    "category": "Digital",
+    "price": 1200,
+    "currency": "KES",
+    "image": "/images/shop/workbook.jpg",
+    "badge": "New"
+  },
+  {
+    "id": "p-02",
+    "name": "Noanne Consulting Tee",
+    "category": "Merch",
+    "price": 2500,
+    "currency": "KES",
+    "image": "/images/shop/tee.jpg",
+    "badge": null
+  },
+  {
+    "id": "p-03",
+    "name": "AI Toolkit Bundle",
+    "category": "Digital",
+    "price": 3500,
+    "currency": "KES",
+    "image": "/images/shop/bundle.jpg",
+    "badge": "Sale"
+  },
+  {
+    "id": "p-04",
+    "name": "Africa's AI Generation Mug",
+    "category": "Merch",
+    "price": 1500,
+    "currency": "KES",
+    "image": "/images/shop/mug.jpg",
+    "badge": null
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "t-01",
+    "quote": "Noanne Consulting transformed how our team thinks about and uses AI. The training was practical, clear, and immediately applicable.",
+    "name": "Sarah M.",
+    "role": "Head of Operations",
+    "avatar": "/images/testimonials/t-01.jpg"
+  },
+  {
+    "id": "t-02",
+    "quote": "The strategic clarity we gained from working with Noanne was invaluable. She bridges the gap between technology and real business impact.",
+    "name": "James K.",
+    "role": "CEO, Tech Startup",
+    "avatar": "/images/testimonials/t-02.jpg"
+  },
+  {
+    "id": "t-03",
+    "quote": "An outstanding speaker and facilitator. Our conference audience left informed, inspired, and ready to act.",
+    "name": "Amina O.",
+    "role": "Event Director",
+    "avatar": "/images/testimonials/t-03.jpg"
+  }
+]
