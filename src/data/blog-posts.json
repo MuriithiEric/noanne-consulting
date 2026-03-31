@@ -1,29 +1,29 @@
 [
   {
     "id": "bp-01",
-    "title": "Why Every African Business Needs an AI Strategy in 2026",
-    "date": "March 10, 2026",
-    "category": "AI Strategy",
-    "excerpt": "AI is no longer optional for competitive businesses. Here is how to build a strategy that works for your context and goals.",
+    "title": "5 AI Tools Every African Business Should Know",
+    "date": "March 15, 2026",
+    "category": "AI Tools",
+    "excerpt": "Discover practical AI tools that are transforming businesses across the continent",
     "image": "/images/blog/blog-01.jpg",
-    "slug": "why-every-african-business-needs-ai-strategy"
+    "slug": "5-ai-tools-every-african-business-should-know"
   },
   {
     "id": "bp-02",
-    "title": "5 AI Tools That Are Transforming How Teams Work",
-    "date": "February 28, 2026",
-    "category": "AI Tools",
-    "excerpt": "From writing assistants to workflow automation, these tools are changing the productivity game for forward-thinking teams.",
+    "title": "Digital Transformation: Where to Start",
+    "date": "March 10, 2026",
+    "category": "Digital Transformation",
+    "excerpt": "A step-by-step guide for organizations beginning their digital journey",
     "image": "/images/blog/blog-02.jpg",
-    "slug": "5-ai-tools-transforming-teams"
+    "slug": "digital-transformation-where-to-start"
   },
   {
     "id": "bp-03",
-    "title": "The Human Side of Digital Transformation",
-    "date": "February 14, 2026",
-    "category": "Digital Transformation",
-    "excerpt": "Technology is only half the equation. Here is why the people side of transformation determines success or failure.",
+    "title": "The Future of Education with AI",
+    "date": "March 5, 2026",
+    "category": "Education",
+    "excerpt": "How artificial intelligence is reshaping learning environments",
     "image": "/images/blog/blog-03.jpg",
-    "slug": "human-side-digital-transformation"
+    "slug": "the-future-of-education-with-ai"
   }
 ]
